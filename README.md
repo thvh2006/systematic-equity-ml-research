@@ -17,6 +17,8 @@ A completed retrospective research case with a negative comparative result: the 
 
 These are hypothetical results after assumed 1 bp fees and 5 bp adverse slippage per side. The paired monthly ML–momentum interval includes zero. Delaying fills by another session reverses their ranking: an execution-sensitivity warning, not a newly selected strategy.
 
+![Saved test net NAV, 2023 to 2025: selected ML vs momentum vs equal weight](artifacts/review/figures/67e88e029e2e17a502a89648950d4006bf5e9b8a2aa5ed749b54925a0167c0e9.png)
+
 ## Why did ML lag?
 
 Post-study analysis of the same consumed test: against momentum, the zero-cost final-NAV shortfall is **$3,045.28**. Differential friction offsets **$82.93**, leaving a **$2,962.35** costed shortfall. Extra costs alone therefore do not explain this comparison. Against equal weight, both zero-cost outcomes and higher friction contribute to the **$6,666.30** net shortfall.
